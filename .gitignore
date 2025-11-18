@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+!*example.env
+.venv/
+
+# Django
+db.sqlite3
+/staticfiles/
+/media/
+/app_project/media/
+
+# IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+/gitlab_access_token.txt
+/my_docker-compose.yml
+docker-compose.dev.yml
+app/nginx/dev.conf
+debug.py
